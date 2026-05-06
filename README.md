@@ -2,6 +2,8 @@
 
 A premium, full-stack SaaS application for managing e-commerce orders, inventory, and users.
 
+ Website Link - https://ecommerce-order-management-system.vercel.app/
+
 ## 🌟 Features
 - **Premium Light UI:** Clean, modern interface with soft shadows, dynamic gradients, and lots of whitespace.
 - **Smooth Animations:** Integrated with Framer Motion for elegant page transitions, scroll reveals, and micro-interactions.
@@ -41,7 +43,7 @@ A premium, full-stack SaaS application for managing e-commerce orders, inventory
    npm install
    npm run dev
    ```
-   Website Link - https://ecommerce-order-management-system.vercel.app/
+  
 
 ## 📂 Architecture
 The project follows a strict MVC pattern on the backend and a modular component-based architecture on the frontend. The UI design tokens are centrally managed in `frontend/src/styles/index.css`.
